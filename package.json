@@ -28,7 +28,7 @@
     "eslint-plugin-sonarjs": "^4.2.3",
     "knip": "^6.53.0",
     "lefthook": "^2.3.1",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
